@@ -19,6 +19,10 @@ cask "maestro" do
     zap trash: [
       "~/Library/Application Support/com.apple.sharedfilelist/com.apple.LSSharedFileList.ApplicationRecentDocuments/com.maestro.app.sfl*",
       "~/Library/Application Support/maestro",
+      "~/Library/Caches/com.maestro.app",
+      "~/Library/Caches/com.maestro.app.ShipIt",
+      "~/Library/Caches/maestro-updater",
+      "~/Library/HTTPStorages/com.maestro.app",
       "~/Library/Preferences/com.maestro.app.plist",
     ]
   end
@@ -28,7 +32,7 @@ cask "maestro" do
     zap trash: "~/.config/maestro"
   end
 
-  url "https://github.com/pedramamini/Maestro/releases/download/v#{release_version}/#{name_prefix}-#{release_version}-#{arch}#{url_end}"
+  url "https://github.com/RunMaestro/Maestro/releases/download/v#{release_version}/#{name_prefix}-#{release_version}-#{arch}#{url_end}"
   name "Maestro"
   desc "AI agent command center"
   homepage "https://runmaestro.ai/"
